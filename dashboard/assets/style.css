@@ -1,0 +1,50 @@
+/* App-wide styling */
+:root {
+    --primary: #1f3b70;
+    --accent: #2d5fa3;
+}
+
+div[data-testid="stMetric"] {
+    background-color: #f9fbfd;
+    border: 1px solid #e3e8ef;
+    border-radius: 12px;
+    padding: 14px 16px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+div[data-testid="stMetricValue"] {
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 1.6rem;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #475569;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+}
+
+h1, h2, h3 {
+    color: #1f2937;
+}
+
+[data-testid="stSidebar"] {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+[data-testid="stSidebar"] * {
+    color: #e2e8f0 !important;
+}
+
+.stDataFrame {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+button[kind="primary"] {
+    background: var(--primary) !important;
+    border-radius: 8px !important;
+}
